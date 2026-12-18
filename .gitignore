@@ -1,0 +1,5 @@
+# This file specifies intentionally untracked files to ignore. Files already tracked by Git are not affected.
+venv/
+__pycache__/
+*.xlsx
+.env
